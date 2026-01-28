@@ -1,0 +1,25 @@
+{
+  "name": "minecraft",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot dev-server.ts",
+    "build": "bun build ./src/main.ts --outdir ./dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/howler": "^2.2.12",
+    "@types/three": "^0.182.0",
+    "vite": "5.4.19"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "alea": "^1.0.1",
+    "howler": "^2.2.4",
+    "simplex-noise": "^4.0.3",
+    "three": "^0.182.0"
+  }
+}
